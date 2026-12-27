@@ -1,7 +1,8 @@
 ## Bhavya Sai Sree Kottapalli
 
 **AI/ML Senior Associate @ Tiger Analytics** · **Google Cloud Certified Professional Data Engineer**  
-Hyderabad, India · **[Portfolio ↗](https://bhavyasskottapalli.github.io)** · **[LinkedIn ↗](https://www.linkedin.com/in/bhavya-sai-sree)** · **[bhavya.ss829@gmail.com](mailto:bhavya.ss829@gmail.com)**
+Hyderabad, India  
+**[Portfolio](https://bhavyasskottapalli.github.io)** · **[LinkedIn](https://www.linkedin.com/in/bhavya-sai-sree)** · **[bhavya.ss829@gmail.com](mailto:bhavya.ss829@gmail.com)**
 
 I'm an AI/ML Engineer with **3+ years of experience** building and scaling **governed multi-agent architectures**, hybrid entity-resolution pipelines, and **cloud-native GCP MLOps** workflows—moving beyond chat interfaces toward autonomous, tool-using systems engineered for enterprise reliability.
 
@@ -15,8 +16,8 @@ I'm an AI/ML Engineer with **3+ years of experience** building and scaling **gov
 
 | Project | Stack & Architecture |
 | :--- | :--- |
-| **[System Architecture Blueprints ↗](https://bhavyasskottapalli.github.io/#architectures)** | Interactive visualizations of multi-agent diagnostics, hybrid entity-resolution governance, MCP thread auditing, and GCP MLOps |
-| **[`gemini-rag-virtual-assistant` ↗](https://github.com/BhavyaSSKottapalli/gemini-rag-virtual-assistant)** | End-to-end RAG virtual assistant built with **Gemini 2.5 Flash**, **FastAPI**, **Streamlit**, **Hugging Face** embeddings, and **Chroma** |
+| **[System Architecture Blueprints](https://bhavyasskottapalli.github.io/#architectures)** | Interactive visualizations of multi-agent diagnostics, hybrid entity-resolution governance, MCP thread auditing, and GCP MLOps |
+| **[`gemini-rag-virtual-assistant`](https://github.com/BhavyaSSKottapalli/gemini-rag-virtual-assistant)** | End-to-end RAG virtual assistant built with **Gemini 2.5 Flash**, **FastAPI**, **Streamlit**, **Hugging Face** embeddings, and **Chroma** |
 | **Daily Stock Intelligence Feed** | Scheduled daily **GitHub Actions** pipeline synthesizing Indian & global pre-market news into LLM bullet digests via push alerts |
 | **Stock Portfolio & IPO Tracker** | Multi-page equity dashboard tracking holdings, sector-allocation analytics, contextual ticker/sector news, and IPO pipelines |
 
