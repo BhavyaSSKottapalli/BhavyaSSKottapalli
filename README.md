@@ -16,7 +16,7 @@ I'm an AI/ML Engineer with **3+ years of experience** building and scaling **gov
 
 | Project | Stack & Architecture |
 | :--- | :--- |
-| **[System Architecture Blueprints](https://bhavyasskottapalli.github.io/#architectures)** | Interactive visualizations of multi-agent diagnostics, hybrid entity-resolution governance, MCP thread auditing, and GCP MLOps |
+| **[Portfolio Website](https://bhavyasskottapalli.github.io)** | Personal engineering portfolio covering industry experience, personal builds, skills, and certifications |
 | **[`gemini-rag-virtual-assistant`](https://github.com/BhavyaSSKottapalli/gemini-rag-virtual-assistant)** | End-to-end RAG virtual assistant built with **Gemini 2.5 Flash**, **FastAPI**, **Streamlit**, **Hugging Face** embeddings, and **Chroma** |
 | **Daily Stock Intelligence Feed** | Scheduled daily **GitHub Actions** pipeline synthesizing Indian & global pre-market news into LLM bullet digests via push alerts |
 | **Stock Portfolio & IPO Tracker** | Multi-page equity dashboard tracking holdings, sector-allocation analytics, contextual ticker/sector news, and IPO pipelines |
