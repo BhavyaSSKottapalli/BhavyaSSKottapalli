@@ -2,7 +2,7 @@
 
 **AI/ML Senior Associate @ Tiger Analytics** · **Google Cloud Certified Professional Data Engineer**  
 Hyderabad, India  
-**[Portfolio](https://bhavyasskottapalli.github.io)** · **[LinkedIn](https://www.linkedin.com/in/bhavya-sai-sree)** · **[bhavya.ss829@gmail.com](mailto:bhavya.ss829@gmail.com)**
+**[Portfolio](https://bhavyasskottapalli.github.io)** · **[LinkedIn](https://www.linkedin.com/in/bhavya-sai-sree)** · **[Credly](https://www.credly.com/users/bhavya-kottapalli)** · **[bhavya.ss829@gmail.com](mailto:bhavya.ss829@gmail.com)**
 
 I'm an AI/ML Engineer with **3+ years of experience** building and scaling **governed multi-agent architectures**, hybrid entity-resolution pipelines, and **cloud-native GCP MLOps** workflows—moving beyond chat interfaces toward autonomous, tool-using systems engineered for enterprise reliability.
 
@@ -32,4 +32,6 @@ I'm an AI/ML Engineer with **3+ years of experience** building and scaling **gov
 
 ### Credentials
 
-**Google Cloud Certified — Professional Data Engineer** · **Google FDE Training** *(Agent Governance & Evaluation)* · **2nd Place — ML Hackathon** *(94% Accuracy)* · **Top 15–25% on Kaggle**
+- **Google Cloud Certified — Professional Data Engineer** & **Certified Partner Specialist: Gemini Agent Development & Gemini Deployment**
+- **Gemini Enterprise Forward Deployed Engineer Bootcamp** & **[25+ Verified Google Cloud AI/Data Badges on Credly](https://www.credly.com/users/bhavya-kottapalli)**
+- **2nd Place — Internal ML Hackathon** *(94% Accuracy)* · **Top 15–25% on Kaggle**
